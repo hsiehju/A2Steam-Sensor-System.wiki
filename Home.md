@@ -18,5 +18,3 @@ to the ground of the Arduino. The Arduino also has Ethernet capabilities that al
 data to our website hosted on a Raspberry Pi. The Arduino in the nacelle will be powered over POE (Power over
 Ethernet). We will use a POE splitter to draw the 12V power line from the Ethernet wire and
 attach it to the power jack of the Arduino.
-
-## Materials
