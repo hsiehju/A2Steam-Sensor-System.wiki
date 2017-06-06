@@ -4,7 +4,7 @@ More about this project: http://wovenwind.wixsite.com/woven-wind/a2-steam-projec
 
 ## System Overview
 
-The overall goal of the sensing system is to provide weather metrics of the wind turbine for the students at A2Steam. The sensor system consists of three sensors: an anemometer for wind speed, a hall-effect sensor for blade speed and a temperature sensor.
+The overall goal of the sensing system is to provide wind turbine and weather metrics to the students of A2Steam Elementary School. The sensor system consists of three sensors: an anemometer for wind speed, a hall-effect sensor for blade speed and a temperature sensor.
 
 ![](https://github.com/hsiehju/A2Steam-Sensor-System/blob/master/docs/sensor_diagram.png)
 
