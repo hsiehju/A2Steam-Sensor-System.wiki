@@ -19,3 +19,6 @@ data to our website. The Arduino in the nacelle will be powered over POE (Power 
 Ethernet). We will use a POE splitter to draw the 12V power line from the Ethernet wire and
 attach it to the power jack of the Arduino.
 
+## Materials
+
+## Design Specifications
