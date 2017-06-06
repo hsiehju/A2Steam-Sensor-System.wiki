@@ -1,2 +1,1 @@
-BlueLab Woven Wind 2017
-Justin Hsieh
+By: Justin Hsieh; BlueLab Woven Wind; 2017
