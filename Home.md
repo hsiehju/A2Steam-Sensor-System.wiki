@@ -15,10 +15,23 @@ anemometer wires exit out of the nacelle into the pole and leave out of a hole 3
 nacelle. The anemometer is mounted onto a rod connected to the structure in order to measure
 accurate wind speed. All sensors will be powered by the 5V (VCC) of the Arduino and attached
 to the ground of the Arduino. The Arduino also has Ethernet capabilities that allows it to push
-data to our website. The Arduino in the nacelle will be powered over POE (Power over
+data to our website hosted on a Raspberry Pi. The Arduino in the nacelle will be powered over POE (Power over
 Ethernet). We will use a POE splitter to draw the 12V power line from the Ethernet wire and
 attach it to the power jack of the Arduino.
 
 ## Materials
 
 ## Design Specifications
+
+### Raspberry Pi Server
+The purpose of the Raspberry Pi is to store the metrics into a database and host a website that graphically displays the data. Students and teachers are able to access the website locally on the school's network.
+
+#### Configuring PHPMyAdmin
+#### Database and Website Interaction
+
+
+### Sensing System
+
+
+
+### Wiring
